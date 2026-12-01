@@ -92,3 +92,8 @@ O Chain of Responsibility permite passar uma solicitação por uma sequência de
 Claiton Alex Warta Junior
 
 Projeto desenvolvido para estudo de Padrões de Projeto (Design Patterns) em Java.
+
+
+## Outros projetos no repositório
+
+- [API de Orçamento com Spring Boot e Spring AI](./api-orcamento-spring-ai/README.md) — integração de IA para registrar e consultar despesas por comandos de voz, com validações e testes unitários.
